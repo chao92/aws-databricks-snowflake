@@ -1,0 +1,20 @@
+# Credentials and local cloud configuration
+.env
+.env.*
+!.env.example
+.aws/
+.databrickscfg
+*.pem
+*.key
+*.p12
+*.tfstate*
+.terraform/
+*.tfvars
+policies/local/
+*.local.json
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+/data/

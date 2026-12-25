@@ -1,0 +1,4 @@
+AdvancedModeRegionRestrictionSecurityControlPolicy — change record, not deployable policy
+UsWest2Partitional.NotAction: add s3:* and sts:AssumeRole
+UsEast1Partitional.NotAction: remove builderid:*, lightsail:CheckSubdomainAvailability, lightsail:CreateSubdomain, lightsail:DeleteSubdomain, lightsail:UpdateSubdomainAssociation
+Keep other entries unchanged. Export actual original and final SCP from AWS console for authoritative backups.
