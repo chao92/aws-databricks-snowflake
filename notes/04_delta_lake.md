@@ -1,13 +1,13 @@
 # Delta Lake
 
-状态：待实操。
+Status: Lab pending.
 
-学习范围：Delta Lake transaction log、ACID、MERGE、Time Travel、OPTIMIZE / VACUUM。
+Topics: Delta Lake transaction log, ACID, MERGE, Time Travel, OPTIMIZE / VACUUM.
 
-## 实验步骤
+## Lab steps
 
-待补充。
+To be added.
 
-## 验证结果与故障排查
+## Validation and troubleshooting
 
-待补充。
+To be added.

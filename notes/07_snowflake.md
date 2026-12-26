@@ -1,13 +1,13 @@
 # Snowflake
 
-状态：待实操。
+Status: Lab pending.
 
-学习范围：Warehouse、RBAC、Storage Integration、External Stage、COPY INTO、Streams & Tasks。
+Topics: Warehouse, RBAC, Storage Integration, External Stage, COPY INTO, Streams & Tasks.
 
-## 实验步骤
+## Lab steps
 
-待补充。
+To be added.
 
-## 验证结果与故障排查
+## Validation and troubleshooting
 
-待补充。
+To be added.

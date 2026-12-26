@@ -1,13 +1,13 @@
 # Mlflow
 
-状态：待实操。
+Status: Lab pending.
 
-学习范围：XGBoost、PR-AUC、MLflow Tracking、Unity Catalog Model Registry、Batch Inference。
+Topics: XGBoost, PR-AUC, MLflow Tracking, Unity Catalog Model Registry, Batch Inference.
 
-## 实验步骤
+## Lab steps
 
-待补充。
+To be added.
 
-## 验证结果与故障排查
+## Validation and troubleshooting
 
-待补充。
+To be added.

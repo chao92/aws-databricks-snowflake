@@ -1,13 +1,13 @@
 # Data Engineering
 
-状态：待实操。
+Status: Lab pending.
 
-学习范围：Synthetic dataset、Auto Loader、Bronze/Silver/Gold、数据质量、Lakeflow Jobs。
+Topics: Synthetic dataset, Auto Loader, Bronze/Silver/Gold, data quality, Lakeflow Jobs.
 
-## 实验步骤
+## Lab steps
 
-待补充。
+To be added.
 
-## 验证结果与故障排查
+## Validation and troubleshooting
 
-待补充。
+To be added.
