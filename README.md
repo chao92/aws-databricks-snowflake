@@ -4,25 +4,7 @@ A hands-on, cloud-executed reference implementation of a fraud analytics and MLO
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  S3[AWS S3 raw JSON] --> B[Bronze / Auto Loader]
-  B --> S[Silver / quality and MERGE]
-  S --> G[Gold / analytics and temporal features]
-  G --> T[XGBoost training / MLflow]
-  T --> R[Unity Catalog model registry]
-  G --> I[Batch inference]
-  R --> I
-  I --> M[PSI and performance monitoring]
-  G --> E[Versioned Parquet delivery]
-  I --> E
-  M --> E
-  E --> X[S3 exchange / Oregon]
-  X --> W[Snowflake external stage / Ohio]
-  W --> C[INFER_SCHEMA and COPY INTO]
-  C --> A[Native analytics and ML tables]
-  A --> L[Isolated CDC lab / Streams and Tasks]
-```
+![Fraud detection pipeline from Amazon S3 through Databricks to Snowflake](docs/architecture.png)
 
 Databricks orchestrates Bronze → Silver → Gold → batch inference → monitoring with Lakeflow Jobs. Training is separate. Snowflake reads the exchange prefix through a dedicated read-only IAM role and storage integration. See [architecture](docs/architecture.md).
 

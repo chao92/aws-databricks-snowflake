@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="112" rx="0" fill="#102943" stroke="none" stroke-width="1.5"/>
+<text x="40" y="70" font-size="46" font-weight="700" fill="white">Fraud detection lakehouse</text>
+<text x="942" y="65" font-size="24" font-weight="700" fill="#c3e2f9">AWS     /     Databricks     /     Snowflake</text>
+<rect x="36" y="144" width="1368" height="386" rx="22" fill="white" stroke="#dae4ee" stroke-width="1.5"/>
+<text x="62" y="190" font-size="30" font-weight="700" fill="#102943">01    Databricks data and inference pipeline</text>
+<text x="62" y="229" font-size="22" font-weight="400" fill="#425c72">Lakeflow Jobs runs five tasks, from Bronze to monitoring.</text>
+<text x="62" y="261" font-size="22" font-weight="400" fill="#425c72">Unity Catalog governs data and model access.</text>
+<rect x="744" y="162" width="634" height="108" rx="16" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="766" y="199" font-size="22" font-weight="700" fill="#007768">Separate training run</text>
+<text x="766" y="238" font-size="22" font-weight="700" fill="#102943">XGBoost  →  MLflow  →  Unity Catalog model registry</text>
+<path d="M1060 270V315" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1052 306l8 9 8 -9" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1077" y="301" font-size="17" font-weight="700" fill="#007768">Model version</text>
+<rect x="60" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(75 336)">
+<path d="M2 5h30l-4 25H6Z M4 10Q17 30 30 10" fill="none" stroke="#b05400" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="75" y="404" font-size="25" font-weight="700" fill="#b05400">Amazon S3</text>
+<text x="75" y="440" font-size="19" font-weight="400" fill="#102943">Raw JSON</text>
+<text x="75" y="468" font-size="19" font-weight="400" fill="#102943">us-west-2</text>
+<path d="M251 410h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="286" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(301 336)">
+<path d="M1 10L17 2 33 10 17 18Z M1 17l16 8 16 -8 M1 24l16 8 16 -8" fill="none" stroke="#9a531a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="301" y="404" font-size="25" font-weight="700" fill="#9a531a">Bronze</text>
+<text x="301" y="440" font-size="19" font-weight="400" fill="#102943">Auto Loader</text>
+<text x="301" y="468" font-size="19" font-weight="400" fill="#102943">Checkpoints</text>
+<path d="M477 410h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="512" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(527 336)">
+<path d="M2 17l10 10L32 5" fill="none" stroke="#526a85" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="527" y="404" font-size="25" font-weight="700" fill="#526a85">Silver</text>
+<text x="527" y="440" font-size="19" font-weight="400" fill="#102943">Validation</text>
+<text x="527" y="468" font-size="19" font-weight="400" fill="#102943">Delta MERGE</text>
+<path d="M703 410h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="738" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(753 336)">
+<path d="M4 30V20h5v10Z M15 30V12h5v18Z M26 30V3h5v27Z" fill="none" stroke="#956800" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="753" y="404" font-size="25" font-weight="700" fill="#956800">Gold</text>
+<text x="753" y="440" font-size="19" font-weight="400" fill="#102943">Analytics</text>
+<text x="753" y="468" font-size="19" font-weight="400" fill="#102943">Temporal features</text>
+<path d="M929 410h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="964" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(979 336)">
+<path d="M3 3l28 14L3 31Z" fill="none" stroke="#007768" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="979" y="404" font-size="25" font-weight="700" fill="#007768">Inference</text>
+<text x="979" y="440" font-size="19" font-weight="400" fill="#102943">Batch scoring</text>
+<text x="979" y="468" font-size="19" font-weight="400" fill="#102943">Predictions</text>
+<path d="M1155 410h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1190" y="320" width="190" height="176" rx="13" fill="#f7f9fc" stroke="#dae4ee" stroke-width="1.5"/>
+<g transform="translate(1205 336)">
+<path d="M1 18h7l5 -14 8 26 5 -12h7" fill="none" stroke="#007768" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1205" y="404" font-size="25" font-weight="700" fill="#007768">Monitoring</text>
+<text x="1205" y="440" font-size="19" font-weight="400" fill="#102943">Feature drift</text>
+<text x="1205" y="468" font-size="19" font-weight="400" fill="#102943">Performance</text>
+<path d="M833 320V285H710V217H743m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M833 497V550H1285V497 M1059 497V550 M833 550H198V603" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 594l8 9 8 -9" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="335" y="535" width="429" height="31" rx="0" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<text x="346" y="557" font-size="21" font-weight="700" fill="#425c72">Gold tables, predictions and monitoring</text>
+<rect x="36" y="608" width="324" height="274" rx="20" fill="#fff4e4" stroke="#f0d7ac" stroke-width="1.5"/>
+<text x="57" y="651" font-size="26" font-weight="700" fill="#b05400">02    S3 exchange</text>
+<g transform="translate(58 680)">
+<path d="M2 5h30l-4 25H6Z M4 10Q17 30 30 10" fill="none" stroke="#b05400" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="57" y="753" font-size="25" font-weight="700" fill="#102943">Parquet snapshots</text>
+<text x="57" y="791" font-size="21" font-weight="400" fill="#102943">Five tables per delivery</text>
+<text x="57" y="828" font-size="21" font-weight="400" fill="#102943">_READY.json written last</text>
+<rect x="388" y="608" width="1016" height="274" rx="20" fill="#e5f3fc" stroke="#c6e2f3" stroke-width="1.5"/>
+<text x="414" y="651" font-size="26" font-weight="700" fill="#00679d">03    Snowflake</text>
+<text x="640" y="650" font-size="21" font-weight="400" fill="#00679d">us-east-2    /    Read-only IAM role for S3 access</text>
+<rect x="414" y="674" width="294" height="184" rx="14" fill="white" stroke="none" stroke-width="1.5"/>
+<g transform="translate(432 691)">
+<path d="M2 5h30l-4 25H6Z M4 10Q17 30 30 10" fill="none" stroke="#00679d" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="432" y="761" font-size="25" font-weight="700" fill="#102943">External stage</text>
+<text x="432" y="798" font-size="21" font-weight="400" fill="#102943">Storage integration</text>
+<text x="432" y="830" font-size="21" font-weight="400" fill="#102943">INFER_SCHEMA</text>
+<rect x="749" y="674" width="294" height="184" rx="14" fill="white" stroke="none" stroke-width="1.5"/>
+<g transform="translate(767 691)">
+<path d="M2 4h30v26H2Z M2 13h30 M2 22h30 M12 13v17" fill="none" stroke="#00679d" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="767" y="761" font-size="25" font-weight="700" fill="#102943">Native tables</text>
+<text x="767" y="798" font-size="21" font-weight="400" fill="#102943">COPY INTO</text>
+<text x="767" y="830" font-size="21" font-weight="400" fill="#102943">Row count checks</text>
+<rect x="1084" y="674" width="294" height="184" rx="14" fill="white" stroke="none" stroke-width="1.5"/>
+<g transform="translate(1102 691)">
+<path d="M2 12Q17 -5 32 12m0 -8v8h-8 M32 22Q17 39 2 22m0 8v-8h8" fill="none" stroke="#00679d" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1102" y="761" font-size="25" font-weight="700" fill="#102943">Isolated CDC lab</text>
+<text x="1102" y="798" font-size="21" font-weight="400" fill="#102943">Streams and Tasks</text>
+<text x="1102" y="830" font-size="21" font-weight="400" fill="#102943">MERGE and audit</text>
+<path d="M714 765h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M365 765h34m-9 -8l9 8 -9 8" fill="none" stroke="#58758c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
