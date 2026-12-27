@@ -1,0 +1,3 @@
+# Snowflake RCP change (reference, not a standalone deployable policy)
+
+Preserve all original statements, including other-service and SourceOrgID protections. Extend existing `DenyExternalSTSForOtherRoles.NotResource` from the Databricks role ARN to an array containing that ARN and `arn:aws:iam::<AWS_ACCOUNT_ID>:role/SnowflakeS3ReadRole`. Add a copy of `ProtectDatabricksRole` named `ProtectSnowflakeRole`, substituting only the Resource with the Snowflake role ARN and `Condition.ArnNotEquals.aws:PrincipalArn` with `<SNOWFLAKE_IAM_USER_ARN>`. Keep the other conditions unchanged. Review actual inherited policies and test before applying. Do not replace the entire organization policy with a partial snippet. Role trust separately enforces External ID.
